@@ -1,0 +1,209 @@
+/* ===== Base Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Page Styling ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #1f2933;
+  line-height: 1.5;
+  padding: 32px;
+}
+
+/* ===== Navbar ===== */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #102a43;
+  padding: 16px 24px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+/* Title inside nav */
+nav h1 {
+  font-size: 1.4rem;
+  margin: 0;
+  color: #ffffff;
+  border: none;
+  padding: 0;
+}
+
+/* Nav links container */
+nav div {
+  display: flex;
+  gap: 16px;
+}
+
+/* Links */
+#updateBtn, 
+#deleteBtn,
+nav a {
+  color: #d9e2ec;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Hover effect */
+
+nav a:hover {
+  background-color: #243b53;
+  color: #ffffff;
+}
+
+#updateBtn:hover, 
+#deleteBtn:hover, 
+nav a:hover {
+  background-color: #ccdae9;
+  color: #192845;
+}
+
+#updateBtn, 
+#deleteBtn {
+  align-items: center;
+  justify-content: space-between;
+  background-color: #1876ce;
+  padding: 16px 24px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+/* ===== Headings ===== */
+h1, h2, h3 {
+  color: #102a43;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2rem;
+  border-bottom: 2px solid #d9e2ec;
+  padding-bottom: 12px;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-top: 24px;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin-top: 20px;
+}
+
+/* ===== Form Container ===== */
+div, form {
+  background: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 10px;
+  padding: 24px;
+  max-width: 800px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  margin-bottom: 24px;
+}
+
+/* ===== Inputs / Select / Textarea ===== */
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 8px;
+  margin-bottom: 16px;
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+  background-color: #fff;
+  font-size: 1rem;
+  color: #1f2933;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* ===== Textarea ===== */
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* ===== Select Options ===== */
+option {
+  color: #1f2933;
+  background: #ffffff;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.radio-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.radio-option input[type="radio"] {
+  width: auto;
+  margin: 0;
+}
+
+/* ===== Buttons ===== */
+button {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+button:disabled {
+  background-color: #9aa5b1;
+  cursor: not-allowed;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #7b8794;
+}
+
+form > *:last-child {
+  margin-bottom: 0;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+}

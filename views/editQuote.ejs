@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD Operations</title>
+    <link href="/css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <%- include('partials/nav.ejs')%>
+    
+    <h1>Updating Quote Data</h1>
+    <form method="POST" action="/quote/edit">
+        <input type="hidden" name="quoteId" value="<%=quoteInfo[0].quoteId%>">
+        Quote:
+        <textarea name="quote"><%=quoteInfo[0].quote%></textarea>
+        <br> 
+        Author:
+        <select name="authorId">
+            <option value="<%=quoteInfo[0].authorId%>">
+                <%=quoteInfo[0].firstName%> 
+                <%=quoteInfo[0].lastName%>
+            </option>
+            <% for (i=0; i < authors.length; i++) { %> 
+                <option value="<%=authors[i].authorId%>">
+                    <%=authors[i].firstName%> 
+                    <%=authors[i].lastName%>
+                </option>    
+            <% } %>
+        </select>
+        <br>
+        Category:
+        <select name="category">
+            <option><%=quoteInfo[0].category%></option>
+            <% for (i=0; i < categories.length; i++) { %> 
+                <option value="<%=categories[i].category%>">
+                    <%=categories[i].category%>
+                </option>
+            <% } %>
+        </select>
+        <br>
+        Likes:
+        <input type="number" name="likes" value="<%=quoteInfo[0].likes%>">
+        <br>
+        <button>Update Quote</button>
+    </form>
+</body>
+
+</html>
